@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mason · Digital Business &amp; AI</title>
+  <meta name="description" content="Mason — 企业数字化与AI应用解决方案实践者。聚焦复杂IT项目交付、AI工具落地、业务流程改进，让技术真正进入业务，让方案走向结果。" />
+  <meta property="og:title" content="Mason · Digital Business & AI" />
+  <meta property="og:description" content="企业数字化与AI应用解决方案实践者 — 让技术真正进入业务，让方案走向结果。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav" id="nav" role="navigation" aria-label="主导航">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#hero">Mason<span class="nav-dot">·</span></a>
+      <ul class="nav-menu" id="navMenu" role="menubar">
+        <li><a class="nav-link" href="#positioning"   data-i18n-key="nav.positioning">专业定位</a></li>
+        <li><a class="nav-link" href="#capabilities"  data-i18n-key="nav.capabilities">能力结构</a></li>
+        <li><a class="nav-link" href="#works"         data-i18n-key="nav.works">代表作品</a></li>
+        <li><a class="nav-link" href="#methodology"   data-i18n-key="nav.methodology">工作方法</a></li>
+        <li><a class="nav-link" href="#insights"      data-i18n-key="nav.insights">专业思考</a></li>
+        <li><a class="nav-link" href="#about"         data-i18n-key="nav.about">关于我</a></li>
+        <li><a class="nav-link nav-link--cta" href="#contact" data-i18n-key="nav.contact">联系合作</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle"
+                aria-label="切换为英文 / Switch to English" title="Switch language">
+          <span class="lang-current" id="langCurrent">中</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-other" id="langOther">EN</span>
+        </button>
+        <button class="nav-toggle" id="navToggle"
+                aria-expanded="false" aria-controls="navMenu" aria-label="切换菜单">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-geo" aria-hidden="true">
+      <svg class="geo-shape geo-1" viewBox="0 0 400 400" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="gGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#6DE0D0" stop-opacity="0.15"/>
+            <stop offset="100%" stop-color="#9FC7FF" stop-opacity="0.05"/>
+          </linearGradient>
+        </defs>
+        <polygon points="0,0 400,0 400,400" fill="url(#gGrad1)" />
+        <line x1="0" y1="0" x2="400" y2="400" stroke="#6DE0D0" stroke-opacity="0.1" stroke-width="1"/>
+        <line x1="100" y1="0" x2="400" y2="300" stroke="#6DE0D0" stroke-opacity="0.07" stroke-width="1"/>
+        <line x1="200" y1="0" x2="400" y2="200" stroke="#9FC7FF" stroke-opacity="0.08" stroke-width="1"/>
+      </svg>
+      <svg class="geo-shape geo-2" viewBox="0 0 300 300" preserveAspectRatio="none">
+        <circle cx="150" cy="150" r="120" fill="none" stroke="#6DE0D0" stroke-opacity="0.08" stroke-width="1"/>
+        <circle cx="150" cy="150" r="80" fill="none" stroke="#9FC7FF" stroke-opacity="0.06" stroke-width="1"/>
+        <circle cx="150" cy="150" r="40" fill="#6DE0D0" fill-opacity="0.06"/>
+      </svg>
+      <svg class="geo-grid" viewBox="0 0 200 200" preserveAspectRatio="none" aria-hidden="true">
+        <pattern id="dots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1" fill="#6DE0D0" fill-opacity="0.12"/>
+        </pattern>
+        <rect width="200" height="200" fill="url(#dots)"/>
+      </svg>
+    </div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Digital Business · AI Application · Solution Delivery</p>
+        <h1 class="hero-title"   data-i18n-key="hero.title">让技术真正进入业务<br>让方案走向结果</h1>
+        <p class="hero-subtitle" data-i18n-key="hero.subtitle">聚焦企业数字化与AI应用解决方案，以复杂IT项目交付为基础，连接业务理解、流程设计、系统集成与AI工具实践。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary"   href="#works"     data-i18n-key="hero.ctaWorks">浏览代表作品</a>
+          <a class="btn btn-secondary" href="#capabilities" data-i18n-key="hero.ctaCapabilities">了解专业方向</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="核心能力方向">
+        <div class="panel-card panel-card--dark">
+          <h2 class="panel-title" data-i18n-key="hero.panelTitle">能力方向</h2>
+          <ul class="panel-list">
+            <li class="panel-item">
+              <span class="panel-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+              </span>
+              <span class="panel-label" data-i18n-key="hero.panel.delivery">项目交付</span>
+              <span class="panel-tag">Delivery</span>
+            </li>
+            <li class="panel-item">
+              <span class="panel-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </span>
+              <span class="panel-label" data-i18n-key="hero.panel.ai">AI应用方案</span>
+              <span class="panel-tag">AI Solutions</span>
+            </li>
+            <li class="panel-item">
+              <span class="panel-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
+              </span>
+              <span class="panel-label" data-i18n-key="hero.panel.process">业务流程改进</span>
+              <span class="panel-tag">Process</span>
+            </li>
+            <li class="panel-item">
+              <span class="panel-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+              </span>
+              <span class="panel-label" data-i18n-key="hero.panel.product">产品化实践</span>
+              <span class="panel-tag">Product</span>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- ===== POSITIONING ===== -->
+    <section class="section section--light" id="positioning">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">01</span>
+          <h2 class="section-title" data-i18n-key="positioning.title">我解决什么问题</h2>
+        </div>
+        <div class="positioning-layout">
+          <div class="positioning-left reveal">
+            <p class="positioning-core" data-i18n-key="positioning.core">我的专业定位是<strong>企业数字化与AI应用解决方案</strong>。</p>
+            <p data-i18n-key="positioning.p1">从软件实施、项目管理、需求协调到系统集成，多年的行业一线经验让我深入理解不同领域的业务逻辑与技术实现之间的鸿沟。如今我正将传统IT项目交付能力延伸至企业数字化、AI应用解决方案、业务流程改进和轻量化产品开发领域。</p>
+            <p data-i18n-key="positioning.p2">我相信好的技术方案来自对业务的深刻理解，而非技术的简单堆砌。</p>
+          </div>
+          <div class="positioning-right reveal">
+            <div class="principle-cards">
+              <div class="principle-card">
+                <span class="principle-num">01</span>
+                <h3 class="principle-title" data-i18n-key="positioning.principles.0.title">业务先于技术</h3>
+                <p class="principle-desc" data-i18n-key="positioning.principles.0.desc">任何技术方案都必须建立在清晰的业务目标之上，技术是实现手段而非目的本身。</p>
+              </div>
+              <div class="principle-card">
+                <span class="principle-num">02</span>
+                <h3 class="principle-title" data-i18n-key="positioning.principles.1.title">方案连接交付</h3>
+                <p class="principle-desc" data-i18n-key="positioning.principles.1.desc">设计方案必须可落地，注重从概念到实施的完整链路，不留执行盲区。</p>
+              </div>
+              <div class="principle-card">
+                <span class="principle-num">03</span>
+                <h3 class="principle-title" data-i18n-key="positioning.principles.2.title">验证优于包装</h3>
+                <p class="principle-desc" data-i18n-key="positioning.principles.2.desc">用实际成果说话，少讲概念多演示。真实可用的原型胜过精美PPT。</p>
+              </div>
+              <div class="principle-card">
+                <span class="principle-num">04</span>
+                <h3 class="principle-title" data-i18n-key="positioning.principles.3.title">持续复盘迭代</h3>
+                <p class="principle-desc" data-i18n-key="positioning.principles.3.desc">每完成一个阶段都进行系统性复盘，沉淀认知并指导下一轮行动。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CAPABILITIES ===== -->
+    <section class="section section--dark" id="capabilities">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">02</span>
+          <h2 class="section-title" data-i18n-key="capabilities.title">能力结构</h2>
+        </div>
+        <p class="section-desc" data-i18n-key="capabilities.desc">四项核心能力相互支撑，形成端到端的项目价值闭环。</p>
+        <div class="capability-grid">
+          <div class="capability-card reveal">
+            <div class="cap-header">
+              <span class="cap-index">A</span>
+              <span class="cap-tag-en">Business Analysis</span>
+            </div>
+            <h3 class="cap-title" data-i18n-key="capabilities.cards.a.title">业务理解与分析</h3>
+            <ul class="cap-list">
+              <li data-i18n-key="capabilities.cards.a.items.0">业务调研与需求拆解</li>
+              <li data-i18n-key="capabilities.cards.a.items.1">流程梳理与问题诊断</li>
+              <li data-i18n-key="capabilities.cards.a.items.2">指标设计与价值评估</li>
+            </ul>
+          </div>
+          <div class="capability-card reveal">
+            <div class="cap-header">
+              <span class="cap-index">B</span>
+              <span class="cap-tag-en">Solution Design</span>
+            </div>
+            <h3 class="cap-title" data-i18n-key="capabilities.cards.b.title">解决方案设计</h3>
+            <ul class="cap-list">
+              <li data-i18n-key="capabilities.cards.b.items.0">总体方案与应用架构</li>
+              <li data-i18n-key="capabilities.cards.b.items.1">技术选型与系统边界划分</li>
+              <li data-i18n-key="capabilities.cards.b.items.2">实施路径规划与风险识别</li>
+            </ul>
+          </div>
+          <div class="capability-card reveal">
+            <div class="cap-header">
+              <span class="cap-index">C</span>
+              <span class="cap-tag-en">Project Delivery</span>
+            </div>
+            <h3 class="cap-title" data-i18n-key="capabilities.cards.c.title">项目管理与交付</h3>
+            <ul class="cap-list">
+              <li data-i18n-key="capabilities.cards.c.items.0">计划管理与跨团队协同</li>
+              <li data-i18n-key="capabilities.cards.c.items.1">供应商管理与质量控制</li>
+              <li data-i18n-key="capabilities.cards.c.items.2">上线部署与验收交付</li>
+            </ul>
+          </div>
+          <div class="capability-card reveal">
+            <div class="cap-header">
+              <span class="cap-index">D</span>
+              <span class="cap-tag-en">AI & Product</span>
+            </div>
+            <h3 class="cap-title" data-i18n-key="capabilities.cards.d.title">AI应用与产品实践</h3>
+            <ul class="cap-list">
+              <li data-i18n-key="capabilities.cards.d.items.0">LLM、RAG、Agent工作流设计</li>
+              <li data-i18n-key="capabilities.cards.d.items.1">人机协同机制与轻量工具开发</li>
+              <li data-i18n-key="capabilities.cards.d.items.2">原型验证与快速迭代</li>
+            </ul>
+          </div>
+        </div>
+        <div class="capability-flow reveal">
+          <div class="flow-step"><span>A</span><span class="flow-arrow" aria-hidden="true">→</span></div>
+          <div class="flow-step"><span>B</span><span class="flow-arrow" aria-hidden="true">→</span></div>
+          <div class="flow-step"><span>C</span><span class="flow-arrow" aria-hidden="true">→</span></div>
+          <div class="flow-step"><span>D</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SELECTED WORKS ===== -->
+    <section class="section section--light" id="works">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">03</span>
+          <h2 class="section-title" data-i18n-key="works.title">代表作品与项目实践</h2>
+        </div>
+        <p class="section-desc" data-i18n-key="works.desc">每个项目都是解决真实业务问题的尝试，以下展示具有代表性的六个案例。</p>
+        <div class="works-grid">
+
+          <article class="work-card work-card--featured reveal">
+            <div class="work-card-badge" data-i18n-key="works.projects.xunji.badge">独立作品 / MVP</div>
+            <h3 class="work-card-title" data-i18n-key="works.projects.xunji.title">寻迹助手</h3>
+            <p class="work-card-desc" data-i18n-key="works.projects.xunji.desc">物业现场管理微信小程序，围绕巡检、留痕、报告生成构建完整工具链。支持水印拍照、任务记录、标签归档、Word/Excel报告导出等功能。</p>
+            <div class="work-card-meta">
+              <dl class="work-detail">
+                <dt data-i18n-key="works.meta.role">个人角色</dt>
+                <dd data-i18n-key="works.projects.xunji.meta.role">独立设计与全栈开发</dd>
+                <dt data-i18n-key="works.meta.techstack">技术栈</dt>
+                <dd>微信小程序 · 云开发</dd>
+                <dt data-i18n-key="works.meta.scale">规模</dt>
+                <dd>18 页面 / 11 云函数 / 22 自研模块</dd>
+                <dt data-i18n-key="works.meta.testing">测试</dt>
+                <dd>391 项自动化测试通过</dd>
+                <dt data-i18n-key="works.meta.status">当前状态</dt>
+                <dd class="status-pending" data-i18n-key="works.projects.xunji.meta.status">内部测试 / MVP阶段</dd>
+              </dl>
+            </div>
+            <a class="work-card-link" href="#" aria-label="了解更多关于寻迹助手" data-i18n-key="works.link">了解项目 →</a>
+          </article>
+
+          <article class="work-card reveal">
+            <div class="work-card-badge" data-i18n-key="works.projects.police.badge">政务项目</div>
+            <h3 class="work-card-title" data-i18n-key="works.projects.police.title">省级警务综合平台</h3>
+            <p class="work-card-desc" data-i18n-key="works.projects.police.desc">参与省级政务综合平台建设，负责客户侧项目管理和多方协调。</p>
+            <div class="work-card-meta">
+              <dl class="work-detail">
+                <dt data-i18n-key="works.meta.time">时间</dt><dd>2023 – 2025</dd>
+                <dt data-i18n-key="works.meta.role">个人角色</dt>
+                <dd data-i18n-key="works.projects.police.meta.role">项目经理 · 需求协调 · 交付验收</dd>
+                <dt data-i18n-key="works.meta.keyskills">关键能力</dt>
+                <dd data-i18n-key="works.projects.police.meta.skills">客户需求沟通 · 供应商协同 · 问题跟踪</dd>
+                <dt data-i18n-key="works.meta.status">当前状态</dt>
+                <dd class="status-done" data-i18n-key="works.meta.done">已交付</dd>
+              </dl>
+            </div>
+            <a class="work-card-link" href="#" aria-label="了解更多关于省级警务综合平台" data-i18n-key="works.link">了解项目 →</a>
+          </article>
+
+          <article class="work-card reveal">
+            <div class="work-card-badge" data-i18n-key="works.projects.hospital.badge">医疗信息化</div>
+            <h3 class="work-card-title" data-i18n-key="works.projects.hospital.title">华西医院智慧门诊叫号项目</h3>
+            <p class="work-card-desc" data-i18n-key="works.projects.hospital.desc">参与预约、分诊、叫号业务流程设计与HIS系统集成协同，保障医疗场景下系统稳定运行。</p>
+            <div class="work-card-meta">
+              <dl class="work-detail">
+                <dt data-i18n-key="works.meta.time">时间</dt><dd>2021 – 2022</dd>
+                <dt data-i18n-key="works.meta.role">个人角色</dt>
+                <dd data-i18n-key="works.projects.hospital.meta.role">需求分析 · 集成协调 · 交付推进</dd>
+                <dt data-i18n-key="works.meta.keyskills">关键能力</dt>
+                <dd data-i18n-key="works.projects.hospital.meta.skills">医疗流程梳理 · 多系统对接 · 上线保障</dd>
+                <dt data-i18n-key="works.meta.status">当前状态</dt>
+                <dd class="status-done" data-i18n-key="works.meta.done">已交付</dd>
+              </dl>
+            </div>
+            <a class="work-card-link" href="#" aria-label="了解更多关于华西医院智慧门诊叫号项目" data-i18n-key="works.link">了解项目 →</a>
+          </article>
+
+          <article class="work-card reveal">
+            <div class="work-card-badge" data-i18n-key="works.projects.grid.badge">能源信息化</div>
+            <h3 class="work-card-title" data-i18n-key="works.projects.grid.title">国家电网系统集成项目</h3>
+            <p class="work-card-desc" data-i18n-key="works.projects.grid.desc">参与能源领域多系统集成与实施，在高压环境下保障交付质量与进度。</p>
+            <div class="work-card-meta">
+              <dl class="work-detail">
+                <dt data-i18n-key="works.meta.time">时间</dt><dd>2018 – 2021</dd>
+                <dt data-i18n-key="works.meta.role">个人角色</dt>
+                <dd data-i18n-key="works.projects.grid.meta.role">系统集成 · 实施管理 · 现场问题解决</dd>
+                <dt data-i18n-key="works.meta.keyskills">关键能力</dt>
+                <dd data-i18n-key="works.projects.grid.meta.skills">多系统协同 · 实施规范制定 · 交付管理</dd>
+                <dt data-i18n-key="works.meta.status">当前状态</dt>
+                <dd class="status-done" data-i18n-key="works.meta.done">已交付</dd>
+              </dl>
+            </div>
+            <a class="work-card-link" href="#" aria-label="了解更多关于国家电网系统集成项目" data-i18n-key="works.link">了解项目 →</a>
+          </article>
+
+          <article class="work-card reveal">
+            <div class="work-card-badge" data-i18n-key="works.projects.gps.badge">流程改进 · 研究探索</div>
+            <h3 class="work-card-title" data-i18n-key="works.projects.gps.title">GPS-IE 物业费收缴流程改进</h3>
+            <p class="work-card-desc" data-i18n-key="works.projects.gps.desc">以物业费收缴为切入点，运用GPS-IE与Rummler-Brache方法进行流程梳理、问题诊断与指标体系设计。</p>
+            <div class="work-card-meta">
+              <dl class="work-detail">
+                <dt data-i18n-key="works.meta.role">个人角色</dt>
+                <dd data-i18n-key="works.projects.gps.meta.role">流程诊断 · 方案设计 · 指标构建</dd>
+                <dt data-i18n-key="works.meta.method">方法论</dt><dd>GPS-IE · Rummler-Brache</dd>
+                <dt data-i18n-key="works.meta.status">当前状态</dt>
+                <dd class="status-pending" data-i18n-key="works.projects.gps.meta.status">诊断与方案探索阶段</dd>
+              </dl>
+            </div>
+            <a class="work-card-link" href="#" aria-label="了解更多关于GPS-IE流程改进项目" data-i18n-key="works.link">了解项目 →</a>
+          </article>
+
+          <article class="work-card reveal">
+            <div class="work-card-badge" data-i18n-key="works.projects.ai-cs.badge">AI应用方案 · POC阶段</div>
+            <h3 class="work-card-title" data-i18n-key="works.projects.ai-cs.title">物业AI客服应用方案</h3>
+            <p class="work-card-desc" data-i18n-key="works.projects.ai-cs.desc">基于LLM+RAG+Agent架构设计物业客服知识查询与服务响应方案，内置知识引用、置信度判断、人工复核与异常处理机制。</p>
+            <div class="work-card-meta">
+              <dl class="work-detail">
+                <dt data-i18n-key="works.meta.role">个人角色</dt>
+                <dd data-i18n-key="works.projects.ai-cs.meta.role">方案设计 · 技术研究 · POC验证</dd>
+                <dt data-i18n-key="works.meta.architecture">技术架构</dt><dd>LLM + RAG + Agent工作流</dd>
+                <dt data-i18n-key="works.meta.mechanism">关键机制</dt>
+                <dd data-i18n-key="works.projects.ai-cs.meta.mechanism">知识溯源引用 · 置信度分层 · 人工兜底</dd>
+                <dt data-i18n-key="works.meta.status">当前状态</dt>
+                <dd class="status-pending" data-i18n-key="works.projects.ai-cs.meta.status">方案设计与技术研究阶段，POC待验证</dd>
+              </dl>
+            </div>
+            <a class="work-card-link" href="#" aria-label="了解更多关于物业AI客服应用方案" data-i18n-key="works.link">了解项目 →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== METHODOLOGY ===== -->
+    <section class="section section--dark" id="methodology">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">04</span>
+          <h2 class="section-title" data-i18n-key="methodology.title">我的工作方法</h2>
+        </div>
+        <div class="method-steps reveal">
+          <div class="method-step">
+            <span class="method-step-num">STEP 01</span>
+            <h3 class="method-step-title" data-i18n-key="methodology.steps.0.title">理解业务</h3>
+            <p class="method-step-desc" data-i18n-key="methodology.steps.0.desc">明确业务目标、用户角色、关键场景与约束条件，建立对项目本质的共同认知。</p>
+          </div>
+          <div class="method-step">
+            <span class="method-step-num">STEP 02</span>
+            <h3 class="method-step-title" data-i18n-key="methodology.steps.1.title">识别问题</h3>
+            <p class="method-step-desc" data-i18n-key="methodology.steps.1.desc">梳理流程、系统、组织协作与数据中的关键障碍，定位真正的瓶颈而非表象症状。</p>
+          </div>
+          <div class="method-step">
+            <span class="method-step-num">STEP 03</span>
+            <h3 class="method-step-title" data-i18n-key="methodology.steps.2.title">设计方案</h3>
+            <p class="method-step-desc" data-i18n-key="methodology.steps.2.desc">形成涵盖业务流程、应用架构、实施计划和评价指标的完整方案，确保可执行。</p>
+          </div>
+          <div class="method-step">
+            <span class="method-step-num">STEP 04</span>
+            <h3 class="method-step-title" data-i18n-key="methodology.steps.3.title">验证迭代</h3>
+            <p class="method-step-desc" data-i18n-key="methodology.steps.3.desc">通过原型、试点、反馈和数据复盘持续改进，用真实效果检验方案有效性。</p>
+          </div>
+        </div>
+        <div class="method-diagram reveal" aria-hidden="true">
+          <div class="diagram-node" data-i18n-key="methodology.diagram.nodes.0">理解业务</div>
+          <div class="diagram-arrow">↓</div>
+          <div class="diagram-node" data-i18n-key="methodology.diagram.nodes.1">识别问题</div>
+          <div class="diagram-arrow">↓</div>
+          <div class="diagram-node" data-i18n-key="methodology.diagram.nodes.2">设计方案</div>
+          <div class="diagram-arrow">↓</div>
+          <div class="diagram-node" data-i18n-key="methodology.diagram.nodes.3">验证迭代</div>
+          <div class="diagram-arrow-loop" data-i18n-key="methodology.diagram.loop">↩ 回到上一步</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INSIGHTS ===== -->
+    <section class="section section--light" id="insights">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">05</span>
+          <h2 class="section-title" data-i18n-key="insights.title">我持续关注的问题</h2>
+        </div>
+        <div class="insights-grid">
+          <article class="insight-card reveal">
+            <span class="insight-num">01</span>
+            <h3 class="insight-title" data-i18n-key="insights.cards.0.title">需求不等于市场</h3>
+            <p class="insight-body" data-i18n-key="insights.cards.0.body">存在用户痛点，不代表客户一定愿意付费。需要验证支付意愿、决策链条、交付成本与可持续收益，才能判断一个机会是否真正成立。</p>
+            <a class="insight-link" href="#" data-i18n-key="insights.readmore">阅读全文 →</a>
+          </article>
+          <article class="insight-card reveal">
+            <span class="insight-num">02</span>
+            <h3 class="insight-title" data-i18n-key="insights.cards.1.title">流程改进不只是考核</h3>
+            <p class="insight-body" data-i18n-key="insights.cards.1.body">绩效问题可能来自目标模糊、流程断裂、资源不足、工具欠缺或管理机制缺陷。应先识别系统性约束，再谈个人责任。</p>
+            <a class="insight-link" href="#" data-i18n-key="insights.readmore">阅读全文 →</a>
+          </article>
+          <article class="insight-card reveal">
+            <span class="insight-num">03</span>
+            <h3 class="insight-title" data-i18n-key="insights.cards.2.title">AI落地要有业务闭环</h3>
+            <p class="insight-body" data-i18n-key="insights.cards.2.body">模型能力只是起点。知识质量、工作流设计、人工兜底机制、数据安全要求和价值衡量指标，共同决定AI应用能否真正跑起来。</p>
+            <a class="insight-link" href="#" data-i18n-key="insights.readmore">阅读全文 →</a>
+          </article>
+          <article class="insight-card reveal">
+            <span class="insight-num">04</span>
+            <h3 class="insight-title" data-i18n-key="insights.cards.3.title">从工具走向产品</h3>
+            <p class="insight-body" data-i18n-key="insights.cards.3.body">开发完成不等于产品成立。真实使用、持续反馈、明确的付费方和可复制的交付模式，才是商业验证的关键标准。</p>
+            <a class="insight-link" href="#" data-i18n-key="insights.readmore">阅读全文 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section section--dark" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">06</span>
+          <h2 class="section-title" data-i18n-key="about.title">从项目交付走向业务与技术的连接者</h2>
+        </div>
+        <div class="about-layout">
+          <div class="about-text reveal">
+            <p data-i18n-key="about.p1">我的职业起点是软件实施与项目管理。多年来参与了政务、医疗、能源等多个行业的信息化建设项目，亲历了从需求沟通到系统上线的全流程，积累了复杂的跨团队协作和交付管理经验。</p>
+            <p data-i18n-key="about.p2">随着技术发展，我开始将重心转向企业数字化与AI应用解决方案——如何用大语言模型、RAG检索增强、Agent工作流等新兴技术解决真实的业务问题，如何让技术方案真正产生可衡量的商业价值。</p>
+            <p data-i18n-key="about.p3">目前重点关注：<strong>企业数字化咨询、AI应用方案设计、AI产品化实践、业务流程与绩效改进</strong>。</p>
+          </div>
+          <div class="about-sidebar reveal">
+            <div class="about-card">
+              <h4 class="about-card-title" data-i18n-key="about.sidebar.cert.title">专业资质</h4>
+              <ul class="about-list">
+                <li data-i18n-key="about.sidebar.cert.items.0">PMP 项目管理专业人士认证</li>
+                <li data-i18n-key="about.sidebar.cert.items.1">硕士 / MBA（在读）</li>
+              </ul>
+            </div>
+            <div class="about-card">
+              <h4 class="about-card-title" data-i18n-key="about.sidebar.industry.title">行业覆盖</h4>
+              <ul class="about-list">
+                <li data-i18n-key="about.sidebar.industry.items.0">政务服务 · 公共安全</li>
+                <li data-i18n-key="about.sidebar.industry.items.1">医疗健康 · 智慧门诊</li>
+                <li data-i18n-key="about.sidebar.industry.items.2">能源电力 · 系统集成</li>
+                <li data-i18n-key="about.sidebar.industry.items.3">物业管理 · 数字化转型</li>
+              </ul>
+            </div>
+            <div class="about-card">
+              <h4 class="about-card-title" data-i18n-key="about.sidebar.focus.title">当前关注</h4>
+              <ul class="about-list">
+                <li data-i18n-key="about.sidebar.focus.items.0">企业数字化咨询与方案落地</li>
+                <li data-i18n-key="about.sidebar.focus.items.1">AI应用方案设计与研究</li>
+                <li data-i18n-key="about.sidebar.focus.items.2">轻量级AI产品开发</li>
+                <li data-i18n-key="about.sidebar.focus.items.3">业务流程绩效改进方法论</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="section-header section-header--centered">
+          <span class="section-number">07</span>
+          <h2 class="section-title" data-i18n-key="contact.title">让我们从一个真实问题开始</h2>
+          <p class="section-desc" data-i18n-key="contact.desc">如需了解完整项目案例、产品演示或方案材料，欢迎通过以下方式联系。</p>
+        </div>
+        <div class="contact-methods reveal">
+          <a class="contact-card" href="mailto:[your-email@example.com]">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </span>
+            <span class="contact-label" data-i18n-key="contact.email.label">邮箱</span>
+            <span class="contact-value">[your-email@example.com]</span>
+          </a>
+          <a class="contact-card" href="https://github.com/[your-username]" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </span>
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">[your-username]</span>
+          </a>
+          <a class="contact-card" href="#" aria-label="微信公众号：[your-wechat-id]">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05a6.127 6.127 0 0 1-.253-1.735c0-3.571 3.231-6.467 7.214-6.467.276 0 .543.027.811.05C16.64 5.758 13.055 2.188 8.691 2.188zm-2.6 4.408c.56 0 1.016.455 1.016 1.016 0 .56-.455 1.016-1.016 1.016-.56 0-1.016-.455-1.016-1.016 0-.56.456-1.016 1.016-1.016zm5.22 0c.56 0 1.016.455 1.016 1.016 0 .56-.456 1.016-1.016 1.016-.56 0-1.016-.455-1.016-1.016 0-.56.456-1.016 1.016-1.016zm4.24 3.178c-3.6 0-6.527 2.584-6.527 5.768 0 3.183 2.927 5.768 6.527 5.768a8.26 8.26 0 0 0 2.38-.348.756.756 0 0 1 .624.086l1.572.92a.273.273 0 0 0 .14.047c.134 0 .24-.11.24-.247 0-.06-.024-.12-.04-.179l-.323-1.226a.494.494 0 0 1 .176-.553C20.906 14.67 21.96 13.003 21.96 11.13v-.003c-.003-3.18-2.93-5.763-6.507-5.763h-.002zm-2.76 3.246c.47 0 .85.38.85.85s-.38.85-.85.85-.85-.38-.85-.85.38-.85.85-.85zm4.92 0c.47 0 .85.38.85.85s-.38.85-.85.85-.85-.38-.85-.85.38-.85.85-.85z"/></svg>
+            </span>
+            <span class="contact-label" data-i18n-key="contact.wechat.label">微信公众号</span>
+            <span class="contact-value">[your-wechat-id]</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Mason · Digital Business &amp; AI</p>
+      <p class="footer-note" data-i18n-key="footer.tagline">让技术真正进入业务，让方案走向结果。</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
