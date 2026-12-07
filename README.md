@@ -25,7 +25,15 @@
 ├── index.html        # 单页 HTML，含所有模块
 ├── styles.css        # 完整样式表，含响应式断点
 ├── script.js         # 交互逻辑：导航切换、滚动监听、淡入动画
-└── README.md         # 部署与修改说明（本文件）
+├── README.md         # 部署与修改说明（本文件）
+└── assets/
+    ├── cases/        # 案例集 PDF（供作品卡片链接）
+    │   ├── delivery-product-cases.pdf   # 项目交付与产品实践案例集
+    │   └── business-diagnosis-cases.pdf # 业务诊断与解决方案设计案例集
+    └── certs/        # 证书图片（关于我·案例与证书资料卡片）
+        ├── pmp.jpg      # PMP 项目管理专业人士认证
+        ├── ipp.jpg      # 国际绩效改进师（IPP）证书
+        └── degree.png   # 硕士毕业证书
 ```
 
 ## 本地预览
@@ -157,7 +165,7 @@ var CONTACT = {
 - 支持键盘导航（Tab 顺序合理，Focus visible 可见）
 - 尊重 `prefers-reduced-motion` 系统设置（自动禁用动画）
 - 所有交互元素均有明确的 aria 属性
-- 图片使用内联 SVG，不依赖外部资源
+- 图标使用内联 SVG；证书图片带 `alt` 文本并启用 `loading="lazy"`
 
 ## 性能优化
 
@@ -166,6 +174,8 @@ var CONTACT = {
 - 仅加载 Inter 字重 400/500/600/700（无需 italic 变体）
 - 无 Google Fonts 渲染阻塞（`display=swap`）
 - CSS/JS 均为纯文本，无编译步骤
+- `assets/` 下的 PDF 与证书图片为本地静态资源：证书图片已启用懒加载；
+  PDF 体积较大（约 0.5–0.6 MB/份），如需可考虑压缩后再发布
 
 ## 后续扩展建议
 
